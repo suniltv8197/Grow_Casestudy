@@ -2,7 +2,7 @@
 
 Goal-based, educational guidance for new investors after their first mutual fund investment.
 
-**Live prototype:** add the link here after hosting.
+**Live prototype:** https://suniltv8197.github.io/Grow_Casestudy/.
 
 ## Disclaimer
 This is an independent student project. It is not an official Groww product and is not affiliated with or endorsed by Groww. It uses dummy data, makes no transactions and gives no investment advice or guaranteed returns. Answers are prepared in advance; no live AI model is used. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.
